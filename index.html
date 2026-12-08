@@ -1,19 +1,13 @@
-<html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
-   Telegram Invite
-  </title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
-  <style>
-   @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
-    body {
-      font-family: 'Roboto', sans-serif;
-    }
-  </style>
- <!-- Meta Pixel Code -->
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>महाराष्ट्र ट्रेडिंग क्लब 🚩</title>
+<meta name="description" content="महाराष्ट्र ट्रेडिंग क्लब - दररोज 2–3 Free Trading Calls.">
+
+<!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -23,85 +17,447 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1342937734205538');
+fbq('init', '1078748558123632');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1342937734205538&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1078748558123632&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel -->
 
- </head>
- <body class="bg-white text-center text-black">
-  <div class="w-full bg-[#0096FF] py-2">
-   <p class="text-white text-base">
-    Don’t have
-    <a class="font-bold underline" href="https://web.telegram.org/" target="_blank">
- Telegram
-</a>
-yet? Try it now!
-   </p>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #071426;
+  --navy2: #0b2140;
+  --blue: #1269c7;
+  --gold: #f1c66b;
+  --white: #ffffff;
+  --muted: #aebed2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 62px 14px 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto','Noto Sans Devanagari',sans-serif;
+  background:
+    radial-gradient(circle at 15% 20%,rgba(23,103,192,.28),transparent 35%),
+    radial-gradient(circle at 90% 80%,rgba(241,198,107,.12),transparent 30%),
+    linear-gradient(145deg,#050e1b,#102849);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  opacity: .13;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);
+  background-size: 35px 35px;
+}
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 12px 8px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  background: linear-gradient(90deg,#09203d,#15518a,#09203d);
+  border-bottom: 1px solid rgba(241,198,107,.35);
+  z-index: 5;
+}
+
+.topbar span {
+  color: var(--gold);
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 430px;
+  position: relative;
+  z-index: 1;
+  animation: enter .7s ease both;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 25px 21px 19px;
+  border-radius: 23px;
+  background: linear-gradient(155deg,#102744,#08182d 65%);
+  border: 1px solid rgba(241,198,107,.55);
+  box-shadow: 0 22px 65px rgba(0,0,0,.4);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  height: 4px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg,#a87523,#ffe9a8,#c08a2d);
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  top: -135px;
+  right: -100px;
+  background: rgba(241,198,107,.08);
+  pointer-events: none;
+}
+
+.logo-frame {
+  width: 174px;
+  height: 174px;
+  margin: 2px auto 15px;
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#a97824,#ffe9a7,#c18a2e);
+  box-shadow: 0 0 28px rgba(241,198,107,.2);
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #102744;
+}
+
+h1 {
+  color: #fff;
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+.gold-line {
+  width: 85px;
+  height: 3px;
+  margin: 10px auto 13px;
+  border-radius: 10px;
+  background: linear-gradient(90deg,transparent,var(--gold),transparent);
+}
+
+.subheading {
+  color: #c5d3e5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.offer {
+  position: relative;
+  margin: 21px 0 17px;
+  padding: 18px 12px;
+  border-radius: 15px;
+  border: 1px solid rgba(241,198,107,.55);
+  background: linear-gradient(135deg,rgba(241,198,107,.16),rgba(241,198,107,.04));
+  box-shadow: inset 0 0 20px rgba(241,198,107,.04);
+}
+
+.offer-label {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 1.5px;
+  margin-bottom: 7px;
+}
+
+.offer-number {
+  font-size: 43px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #fff;
+  text-shadow: 0 2px 20px rgba(241,198,107,.2);
+}
+
+.offer-number small {
+  font-size: 17px;
+  color: var(--gold);
+}
+
+.offer-desc {
+  color: #d5e0ee;
+  font-size: 13px;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin: 16px 0 19px;
+}
+
+.feature {
+  border-radius: 10px;
+  padding: 11px 7px;
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.1);
+  color: #e5edf8;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.feature span {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.timer-area {
+  margin: 15px 0 17px;
+}
+
+.timer-title {
+  color: #c1cede;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.timer-circle {
+  width: 70px;
+  height: 70px;
+  margin: auto;
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(241,198,107,.08);
+  box-shadow: 0 0 22px rgba(241,198,107,.12);
+}
+
+#timer {
+  font-size: 29px;
+  font-weight: 900;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-caption {
+  color: #899bb1;
+  font-size: 10px;
+  margin-top: 7px;
+}
+
+.join-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 60px;
+  border-radius: 13px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: .7px;
+  background: linear-gradient(110deg,#087bd1,#0755a5,#087bd1);
+  background-size: 200% 100%;
+  border: 1px solid rgba(255,255,255,.25);
+  box-shadow: 0 8px 27px rgba(0,103,202,.36);
+  animation: shine 4s linear infinite, pulse 2s infinite;
+  transition: transform .2s ease;
+}
+
+.join-btn:hover {
+  transform: translateY(-3px);
+}
+
+.telegram-icon {
+  font-size: 23px;
+}
+
+.button-caption {
+  color: #aabbd0;
+  font-size: 10px;
+  margin-top: 9px;
+}
+
+.disclaimer {
+  margin-top: 18px;
+  padding: 11px;
+  border-radius: 9px;
+  text-align: left;
+  color: #aebed1;
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.09);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.disclaimer strong {
+  color: var(--gold);
+}
+
+.footer {
+  margin-top: 14px;
+  color: #7f94ad;
+  font-size: 10px;
+}
+
+@keyframes enter {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%,100% { box-shadow: 0 8px 27px rgba(0,103,202,.3); }
+  50% { box-shadow: 0 8px 35px rgba(0,130,255,.55); }
+}
+
+@keyframes shine {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+@media(max-width:380px) {
+  .card { padding: 22px 15px 17px; }
+  .logo-frame { width: 150px; height: 150px; }
+  h1 { font-size: 22px; }
+  .offer-number { font-size: 38px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  🚩 <span>महाराष्ट्र ट्रेडिंग क्लब</span> 🧿
+</div>
+
+<main class="wrapper">
+<section class="card">
+
+  <div class="logo-frame">
+    <img
+      src="https://i.ibb.co/35JMjd7d/Whats-App-Image-2026-12-08-at-10-19-27-AM.jpg"
+      alt="महाराष्ट्र ट्रेडिंग क्लब Logo"
+      class="logo">
   </div>
-  <div class="pt-6 pb-4">
-    <img alt="Marathi Share Bazaar Logo" class="mx-auto rounded-full" height="100" src="https://i.ibb.co/LzvrkfRq/photo-6204203005402353686-c.jpg" width="100"/>
+
+  <h1>महाराष्ट्र ट्रेडिंग क्लब 🚩</h1>
+  <div class="gold-line"></div>
+
+  <p class="subheading">
+    मराठी ट्रेडर्ससाठी खास Telegram Community
+  </p>
+
+  <div class="offer">
+    <div class="offer-label">DAILY FREE TRADING CALLS</div>
+    <div class="offer-number">2–3 <small>FREE</small></div>
+    <div class="offer-desc">दररोज 2–3 Free Calls</div>
   </div>
-  
-  <h1 class="text-3xl font-extrabold mb-2 flex justify-center items-center gap-2 px-4">
-   <span>
-मराठी ट्रेडिंग कट्टा 🚩🧿
-   </span>
-  </h1>
-  <p class="text-base mb-4">
-   17295 subscribers
-  </p>
-  <p class="text-base mb-2 px-4 max-w-[320px] mx-auto">
-   <span class="inline-block align-middle">
-    <img alt="Emoji of man with glasses" class="inline" height="20" src="https://storage.googleapis.com/a1aa/image/c60b68cc-4aa8-46d6-1973-18395cde8194.jpg" width="20"/>
-   </span>
-   Start Your Profitable Journey with US
-  </p>
-  <p class="text-base mb-2 px-4 max-w-[320px] mx-auto">
-   🚀 ऍडव्हान्स कॉल आणि active झाल्यावर active मेसेज येणार
-  </p>
-  <p class="text-base mb-4 px-4 max-w-[320px] mx-auto">
-   ✅ आताच lifetime फ्री ग्रुप जॉईन करा👇🏻
-  </p>
-  <p class="text-lg font-semibold text-red-600 mb-4">
-   Invitation closes in
-   <span id="countdown">10</span> s
-  </p>
-  <a id="join-now-btn"
-   href="https://t.me/+dt8mqaKpLCY2Njdl"
-   target="_blank" rel="noopener noreferrer"
-   class="inline-block bg-[#0078D7] text-white text-base font-normal py-2 px-6 rounded-md mb-6">
-   VIEW IN TELEGRAM
+
+  <div class="features">
+    <div class="feature">
+      <span>📊</span>
+      Market Updates
+    </div>
+    <div class="feature">
+      <span>🎯</span>
+      Trading Calls
+    </div>
+    <div class="feature">
+      <span>📈</span>
+      Market Analysis
+    </div>
+    <div class="feature">
+      <span>🚩</span>
+      Marathi Community
+    </div>
+  </div>
+
+  <div class="timer-area">
+    <div class="timer-title">JOIN NOW</div>
+    <div class="timer-circle">
+      <span id="timer">10</span>
+    </div>
+    <div class="timer-caption">Countdown</div>
+  </div>
+
+  <a class="join-btn"
+     href="https://t.me/+aLiWOe3I0IdjYmM1"
+     target="_blank"
+     rel="noopener noreferrer"
+     onclick="trackJoin()">
+    <span class="telegram-icon">✈</span>
+    JOIN TELEGRAM
+    <span>➜</span>
   </a>
 
-  <p class="text-gray-600 text-sm mb-6 px-4 max-w-[320px] mx-auto">
-   If you have Telegram you can view and join, ट्रेडिंग कट्टा 🔝🚀🤝 right away.
-  </p>
+  <div class="button-caption">
+    Tap above to join the Telegram community
+  </div>
 
-  <script>
-   let timeLeft = 10;
-   const countdownEl = document.getElementById('countdown');
-   
+  <div class="disclaimer">
+    <strong>⚠️ Disclaimer:</strong>
+    ही माहिती केवळ शैक्षणिक व माहितीच्या उद्देशाने आहे.
+    ही वैयक्तिक आर्थिक किंवा गुंतवणूक सल्ला सेवा नाही.
+    ट्रेडिंगमध्ये आर्थिक जोखीम असून भांडवलाचे नुकसान
+    होऊ शकते. स्वतः संशोधन करूनच निर्णय घ्या.
+  </div>
 
-   const timer = setInterval(() => {
-     if(timeLeft <= 0){
-       clearInterval(timer);
-       countdownEl.textContent = '0';
-       // Auto click after countdown ends
-       joinBtn.click();
-     } else {
-       countdownEl.textContent = timeLeft;
-     }
-     timeLeft -= 1;
-   }, 1000);
+  <div class="footer">
+    © 2026 महाराष्ट्र ट्रेडिंग क्लब 🚩🧿
+  </div>
 
-   // Facebook Pixel custom event on button click
-   joinBtn.addEventListener('click', function () {
-     fbq('trackCustom', 'JoinNowClicked');
-   });
-  </script>
- </body>
+</section>
+</main>
+
+<script>
+let seconds = 10;
+const timer = document.getElementById("timer");
+
+const countdown = setInterval(() => {
+  seconds--;
+  timer.textContent = seconds;
+
+  if (seconds <= 0) {
+    clearInterval(countdown);
+    timer.textContent = "0";
+  }
+}, 1000);
+
+function trackJoin() {
+  if (typeof fbq === "function") {
+    fbq('trackCustom', 'JoinNowClicked');
+  }
+}
+</script>
+
+</body>
 </html>
+
